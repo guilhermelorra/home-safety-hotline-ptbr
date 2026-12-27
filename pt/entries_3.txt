@@ -1,0 +1,344 @@
+@@ 58
+<b>DESCRIÇÃO:</b>
+
+Toupeiras são pequenos mamíferos peludos, marrom-escuros, de focinho rosado e pontudo, conhecidos por viver em tocas profundas. Suas tocas costumam parecer montinhos em forma de vulcão, e elas comem insetos.
+
+<b>PERIGO:</b>
+
+Toupeiras podem morder humanos e transmitir doenças fatais, como a raiva, por isso recomenda-se cautela. Também têm relações próximas com aqueles abaixo do solo, o que pode trazer mais perigo se forem provocadas.
+
+<b>SOLUÇÃO:</b>
+
+Toupeiras são persistentes e geralmente não podem ser convencidas a ir embora sozinhas. Porém, podem ser capturadas e removidas manualmente com várias armadilhas comuns que não machucam o animal. ATENÇÃO: NUNCA MATE UMA TOUPEIRA. Também é possível utilizar o Serviço de Remoção de Pragas da HSH.
+@@ 59
+<b>DESCRIÇÃO:</b>
+
+Feiticeiros da Montanha são criaturas humanoides que lembram homens idosos. Permanecem adormecidos em seus domínios nas alturas até o Solstício de Inverno. Ao despertar, suas vocalizações estrondosas podem ser ouvidas a quilômetros de distância. Moradores afetados costumam relatar ecos, roncos, tremores e, às vezes, avalanches.
+
+<b>PERIGO:</b>
+
+Feiticeiros da Montanha são extremamente territoriais e representam um perigo mortal direto para qualquer humano ou animal que se estabeleça ou vagueie perto de seus domínios. Seus encantamentos, que fazem a terra tremer, também podem causar danos graves à fundação de uma casa.
+
+<b>SOLUÇÃO:</b>
+
+Feiticeiros da Montanha não podem ser removidos com segurança por força humana, mas, devido à sua presença extremamente perigosa, é altamente recomendável utilizar o Serviço de Controle de Pragas da HSH o quanto antes.
+
+@@ 60
+<b>DESCRIÇÃO:</b>
+
+O Rei dos Camundongos é um membro proeminente de um clã traiçoeiro de camundongos, conhecido por recrutá-los e liderá-los em atividades nefastas, como motins, assaltos e assassinatos. Moradores com O Rei dos Camundongos costumam relatar guinchos, arranhões e comportamentos estranhos dos camundongos, como coordenação em massa ou tentativas de comunicação.
+
+<b>PERIGO:</b>
+
+O Rei dos Camundongos representa uma ameaça enorme a todos os seres vivos, e sua destruição deve ser prioridade imediata.
+
+<b>SOLUÇÃO:</b>
+
+O Rei dos Camundongos deve ser detido a todo custo, por quaisquer meios necessários. Os moradores são fortemente encorajados a usar métodos letais de remoção, incluindo, mas não se limitando a, ratoeiras, sprays tóxicos, objetos cortantes ou qualquer arma de fogo registrada. Caso não se disponham, recomenda-se utilizar o Serviço de Controle de Pragas da HSH.
+@@ 61
+<b>DESCRIÇÃO:</b>
+
+Portas do Vizinho são estruturas parecidas com batentes de porta que podem surgir em porões. Quando atravessadas, causam confusão, além de paralelismo.
+
+<b>PERIGO:</b>
+
+Portas do Vizinho não causam dano direto a humanos, mas, se atravessadas, o paralelismo resultante costuma provocar atividades domésticas indesejadas, como mudanças de comportamento ou aparentes lapsos de memória na pessoa que sai do outro lado.
+
+<b>SOLUÇÃO:</b>
+
+É complicado remover uma Porta do Vizinho sem acabar passando o corpo por ela por acidente e desencadear a atividade paralela. Recomenda-se utilizar o Serviço de Remoção de Portas da HSH. Pode-se evitar o surgimento delas praticando a atenção plena e não deixando a mente divagar desejando outros rumos de vida.
+@@ 62
+<b>DESCRIÇÃO:</b>
+
+Gnomos Noturnos são pequenas criaturas peludas de cabeça pontuda. Costumam entrar nos quartos de humanos para observá-los enquanto dormem. Moradores afetados costumam relatar vê-los no meio da noite, ou ouvir uma respiração pesada de madrugada.
+
+<b>PERIGO:</b>
+
+Não se tem notícia de que Gnomos Noturnos sejam letais para humanos, mas quem tem problemas cardíacos deve considerar o uso de máscara de dormir para não levar um susto com a presença deles.
+
+<b>SOLUÇÃO:</b>
+
+Gnomos Noturnos se mudam para outras casas se ficarem entediados ou inquietos com o sono dos moradores. No entanto, não há garantia de que vão se entediar com você caso achem o seu sono divertido o bastante.
+@@ 63
+<b>DESCRIÇÃO:</b>
+
+Fogos-Fátuos Noturnos são uma subespécie de fogo-fátuo na forma de luzes brilhantes e flutuantes. Costumam pairar do lado de fora das janelas à noite, sussurrando promessas de riqueza e boa sorte.
+
+<b>PERIGO:</b>
+
+Fogos-Fátuos Noturnos não são perigosos para humanos, a menos que alguém lhes dê ouvidos. Evite escutar seus sussurros e seguir suas orientações.
+
+<b>SOLUÇÃO:</b>
+
+Fogos-Fátuos Noturnos se mudam para outras casas depois de cerca de uma semana se forem sempre ignorados. Recomenda-se abafar os sussurros com música ou usar máscara de dormir para não atrapalhar o sono.
+@@ 64
+<b>DESCRIÇÃO:</b>
+
+Ogras são grandes criaturas das cavernas, de 2,40 a 3 metros de altura, geralmente ativas apenas em grandes altitudes durante o inverno. Moradores em geral não encontram uma Ogra diretamente, mas relatam outras consequências de sua presença, como Rapazes de Yule ou Gatos de Yule.
+
+<b>PERIGO:</b>
+
+Em casos raros, uma Ogra decide visitar uma casa quando não consegue capturar seus alvos por outros meios. Devido ao seu tamanho, a entrada dela pode ser catastrófica para o telhado, a fundação e os habitantes.
+
+<b>SOLUÇÃO:</b>
+
+Para impedir que uma Ogra entre em sua casa, é altamente recomendável não deixar a situação escalar permitindo o acesso dos Rapazes de Yule. Moradores que queiram evitar chamar a atenção de uma Ogra em primeiro lugar podem reforçar e incentivar o bom comportamento das crianças.
+
+@@ 65
+<b>DESCRIÇÃO:</b>
+
+Perchta é uma grande criatura humanoide que lembra vagamente uma mulher idosa, com nariz em forma de bico e pele longa como um lençol. É conhecida por entrar em casas cheias de lixo, caos e imundície. Moradores visitados por Perchta costumam relatar invasões, barulhos noturnos de coisas batendo e pele descamada no chão.
+
+<b>PERIGO:</b>
+
+Perchta é incrivelmente perigosa para quem habita os domínios que ela escolhe, pois muitas vezes usa os humanos próximos como espantalhos improvisados para afastar outras pragas. A maioria dos adultos não sobrevive a esse processo.
+
+<b>SOLUÇÃO:</b>
+
+Perchta não pode ser removida com facilidade ou segurança de uma casa que reivindicou, por isso recomenda-se evacuar imediatamente se houver suspeita de sua presença. Evite atraí-la em primeiro lugar mantendo a casa limpa e livre de sujeira.
+@@ 66
+<b>DESCRIÇÃO:</b>
+
+Diabretes de Pinheiro são uma pequena subespécie verde de diabrete conhecida por habitar pinheiros. Moradores costumam relatar sons de farfalhar ou agulhas de pinheiro e seiva em lugares estranhos.
+
+<b>PERIGO:</b>
+
+Diabretes de Pinheiro são inofensivos se deixados em paz, mas podem se tornar perigosos se o lar deles for perturbado. Já causaram incêndios ou curtos-circuitos quando aparelhos elétricos, como pisca-piscas, foram introduzidos em seus lares.
+
+<b>SOLUÇÃO:</b>
+
+Diabretes de Pinheiro mantêm o lar escolhido por toda a vida, que dura de 160 a 180 anos, por isso recomenda-se não incomodá-los e não enfeitar árvores que eles habitem. Os moradores também podem transferir com segurança uma árvore habitada para longe de casa utilizando o Serviço de Controle de Pragas da HSH.
+
+@@ 67
+<b>DESCRIÇÃO:</b>
+
+Excrescências de Cano são um tipo de fungo conhecido por morar dentro de estruturas úmidas em forma de tubo, como canos. Muitas vezes crescem um pouco mais que o cano que habitam e, por isso, o entopem indefinidamente até serem removidas. São conhecidas por fazer altos ruídos borbulhantes de digestão depois de uma refeição completa.
+
+<b>PERIGO:</b>
+
+Excrescências de Cano tentam comer qualquer coisa que entre em seus domínios. Os acidentes mais comuns acontecem quando uma criança tenta enfiar a mão no lar delas. Não tente enfiar a mão no lar de uma Excrescência de Cano ativa. Fora isso, são inofensivas para humanos.
+
+<b>SOLUÇÃO:</b>
+
+Para tirar uma Excrescência de Cano do lar, é preciso oferecer um substituto. Qualquer cano de PVC comum serve. Enfeite o interior do novo lar com uma variedade de caldos de carne e insetos. Coloque-o perto de uma das aberturas do cano e deixe durante a noite. No dia seguinte, a Excrescência deve ter se mudado para o novo lar, e então pode ser levada com segurança para longe da casa.
+@@ 68
+<b>DESCRIÇÃO:</b>
+
+Hobbs de Encanamento são uma subespécie de Hobb conhecida por morar dentro de estruturas em forma de tubo, como canos. Não usam rosto falso e são muito menores que a maioria dos Hobbs. Costumam sair do lar à noite e consumir toda sujeira, crosta e cabelo nos arredores, limpando-os no processo.
+
+<b>PERIGO:</b>
+
+Hobbs de Encanamento não são um perigo direto para humanos, mas sua presença física pode, com o tempo, causar vazamentos ou entupimentos. Se provocados, também são capazes de travessuras e de metamorfose.
+
+<b>SOLUÇÃO:</b>
+
+Depois de instalados, Hobbs de Encanamento não podem ser convencidos a ir embora. Em vez disso, deve-se evitar provocar a metamorfose deixando uma mecha de cabelo perto do lar deles à noite.
+@@ 69
+<b>DESCRIÇÃO:</b>
+
+Pookas são criaturas sem forma que costumam habitar as casas com a forma e a aparência de um animal de estimação. Têm o costume de substituir animais comuns, como cães e gatos, e viver no lugar deles para observar os moradores comendo e dormindo. Moradores com Pookas costumam relatar comportamentos incomuns ou assustadores dos animais.
+
+<b>PERIGO:</b>
+
+Pookas são relativamente inofensivos para humanos, mas os corpos descartados dos animais de estimação que deixam para trás podem, com o tempo, criar outros riscos de pragas e doenças na casa. Um mau cheiro indica decomposição, e o corpo descartado deve ser encontrado e removido imediatamente.
+
+<b>SOLUÇÃO:</b>
+
+É possível incentivar Pookas a deixar a casa não dando atenção ao que fazem. Eles se alimentam da atenção de moradores assustados, então evite gritar quando for surpreendido e tente ignorar a presença deles sempre que possível.
+@@ 70
+<b>DESCRIÇÃO:</b>
+
+Portais são aberturas em forma de porta que levam a um local ao ar livre que não é o do morador, descobertas na maioria das vezes em porões ou adegas subterrâneas. Moradores com portais costumam relatar correntes de ar frio, sonhos estranhos e uma forte vontade de entrar.
+
+<b>PERIGO:</b>
+
+Portais podem introduzir uma grande variedade de elementos perigosos numa casa e devem ser resolvidos assim que descobertos. Também podem causar correntes de ar e problemas de aquecimento.
+
+<b>SOLUÇÃO:</b>
+
+Portais devem ser lacrados com tábuas, tijolos ou outros materiais de construção comuns. A vedação deve ser hermética, para não permitir que nada entre na casa. Recomenda-se utilizar o serviço de Segurança Residencial da HSH para garantir que os portais sejam lacrados com segurança.
+@@ 71
+<b>DESCRIÇÃO:</b>
+
+Guaxinins são pequenos mamíferos noturnos de pelagem cinza e marrom, conhecidos por revirar latas de lixo ou fazer ninho em sótãos. Moradores infestados costumam relatar lixo espalhado com frequência ou barulhos de coisas batendo à noite.
+
+<b>PERIGO:</b>
+
+Guaxinins podem morder humanos e transmitir doenças fatais, como a raiva, por isso recomenda-se cautela. Além disso, suas fezes podem conter parasitas mortais que, se inalados ou ingeridos por acidente, podem causar danos neurológicos progressivos em humanos e até a morte.
+
+<b>SOLUÇÃO:</b>
+
+Guaxinins são bastante inteligentes e, por isso, bem difíceis de remover com segurança. Medidas preventivas incluem prender bem as lixeiras e bloquear qualquer acesso externo ao sótão. É altamente recomendável utilizar o Serviço de Remoção de Pragas da HSH.
+@@ 72
+<b>DESCRIÇÃO:</b>
+
+Ninfas da Chuva são uma subespécie de ninfa mais ativa durante temporais. São humanoides tênues, de olhos brilhantes, que muitas vezes aparecem perto de janelas e portas, pedindo para entrar. Moradores atormentados por elas costumam relatar alagamentos.
+
+<b>PERIGO:</b>
+
+Os alagamentos que as Ninfas da Chuva provocam podem causar danos por água, o que pode sair caro e ser perigoso para a casa.
+
+<b>SOLUÇÃO:</b>
+
+Ninfas da Chuva são muito fáceis de evitar, pois basta ignorar os pedidos para entrar. Recomenda-se ficar longe de portas e janelas durante temporais, para não ter de aguentar as várias tentações e ameaças de uma Ninfa da Chuva.
+@@ 73
+<b>DESCRIÇÃO:</b>
+
+Reanimações são quaisquer restos mortais de seres vivos capazes de se mover sozinhos. Moradores com Reanimações costumam relatar maus cheiros, terra arrastada para dentro de casa e grandes buracos no chão surgindo perto ou ao redor da casa.
+
+<b>PERIGO:</b>
+
+Reanimações podem transmitir uma grande variedade de doenças e parasitas perigosos e letais para humanos, portanto a proximidade ou o contato devem ser evitados a todo custo. Também são muito usadas para praticar violência direta contra moradores e são incrivelmente hábeis em se esconder e esperar momentos de vulnerabilidade.
+
+<b>SOLUÇÃO:</b>
+
+A perseguição das Reanimações é lenta, mas implacável, então mudar de casa não é necessário nem aconselhável. Recomenda-se entrar em contato com amigos, vizinhos ou desconhecidos que o morador possa ter ofendido recentemente e fazer as pazes ou negociar.
+@@ 74
+<b>DESCRIÇÃO:</b>
+
+Nariz Vermelho é uma doença sazonal cujo principal sintoma é uma excrescência vermelha, parecida com uma frutinha, que brota do focinho de mamíferos. É mais comum em animais selvagens, mas pode ser transmitida a humanos pelos esporos liberados depois da floração.
+
+<b>PERIGO:</b>
+
+Embora doa durante a fase de crescimento, o Nariz Vermelho é em geral inofensivo para humanos e animais, com repouso e cuidados adequados.
+
+<b>SOLUÇÃO:</b>
+
+O Nariz Vermelho some sozinho depois de florir. Para evitar que se espalhe, recomenda-se isolar o indivíduo afetado até passar a floração.
+@@ 75
+<b>DESCRIÇÃO:</b>
+
+O Santo é um Feiticeiro que às vezes lembra um homem idoso e barbudo, vestido com mantos grossos, muitas vezes visto montando uma criatura pálida parecida com um cavalo. O Santo é conhecido por viajar à noite através de nevascas, deixando artefatos estranhos na soleira das casas. Com frequência, a chegada do Santo é seguida pouco depois pelO Pecador.
+
+<b>PERIGO:</b>
+
+Aceitar os artefatos concedidos pelO Santo, levando-os para dentro de casa, muitas vezes faz com que o presenteado tenha grande fortuna e sorte por um período de trinta anos. Passados os trinta anos, O Santo voltará para cobrar o que lhe é devido. Não é aconselhável aceitar esses presentes.
+
+<b>SOLUÇÃO:</b>
+
+Embora não se possa impedir O Santo de entregar seus presentes, os moradores podem simplesmente retirá-los da soleira e queimá-los ao ar livre para evitar uma aceitação acidental. No entanto, é altamente recomendável esperar até a manhã do dia depois do seguinte para remover esses presentes.
+
+@@ 76
+<b>DESCRIÇÃO:</b>
+
+Mudas são pequenas criaturas insetoides do tamanho de um pulgão. Costumam se enterrar em jardineiras e jardins ao ar livre, alimentando-se das raízes das ervas daninhas próximas.
+
+<b>PERIGO:</b>
+
+Embora o hábito de matar ervas daninhas possa torná-las úteis para jardineiros, as Mudas são extremamente territoriais e reagem com violência a qualquer coisa que dispute sua fonte de alimento. <b>Nunca arranque uma erva daninha de um jardim infestado por Mudas.</b> Elas são conhecidas por compelir competidores a cometer atos violentos contra si mesmos ou contra os outros.
+
+<b>SOLUÇÃO:</b>
+
+Para remover Mudas de um jardim, não se deve chegar perto de onde elas se alimentam. Em vez disso, use uma mangueira, aspersores ou equipamentos de longo alcance semelhantes para encharcar e afogar as Mudas de longe.
+@@ 77
+<b>DESCRIÇÃO:</b>
+
+Fundações Cedendo são problemas estruturais na fundação de uma casa, com causas muito variadas, que podem danificar o imóvel com o tempo ou acabar fazendo com que afunde e desabe por completo. Moradores nessa situação costumam relatar rachaduras em paredes ou no teto, pisos desnivelados ou ralos que não funcionam direito.
+
+<b>PERIGO:</b>
+
+Fundações Cedendo representam um perigo grave e mortal para a casa e seus habitantes, pois a instabilidade e o eventual desabamento podem causar diversas situações de risco para quem ficar preso lá dentro.
+
+<b>SOLUÇÃO:</b>
+
+Moradores com Fundações Cedendo são fortemente aconselhados a utilizar imediatamente o Serviço de Reparo de Fundações da HSH para evitar mais danos ou um desabamento, embora a situação possa variar conforme a causa.
+
+@@ 78
+<b>DESCRIÇÃO:</b>
+
+O Pecador é uma grande criatura bípede parecida com um bode, conhecida por invadir casas e devorar crianças humanas, geralmente chegando depois que passa uma nevasca. Moradores costumam relatar som de correntes ou cascos, portas ou janelas quebradas e crianças desaparecidas.
+
+<b>PERIGO:</b>
+
+O Pecador é extremamente perigoso para crianças que cruzem seu caminho, pois tenta vorazmente devorá-las assim que as vê. Adultos grandes demais para serem comidos geralmente não correm risco, a menos que tentem se meter entre O Pecador e seu banquete.
+
+<b>SOLUÇÃO:</b>
+
+O Pecador não entra nas casas que têm um presente dO Santo na soleira. Por isso, é altamente recomendável não remover esses presentes na noite de uma nevasca. Depois de se alimentar, O Pecador continua indo de casa em casa.
+
+@@ 79
+<b>DESCRIÇÃO:</b>
+
+Golens de Neve são grandes montes de neve em forma humanoide, capazes de se mover sozinhos. Moradores infestados costumam relatar pisos molhados, quedas de energia, aquecedores que passaram a falhar ou quebraram, ou formações estranhas de neve fora de casa.
+
+<b>PERIGO:</b>
+
+Golens de Neve podem ser perigosos para humanos de várias formas. A tendência de atacar os aquecedores da casa, especialmente durante frio intenso, pode causar problemas médicos como queimaduras de frio ou hipotermia. O contato direto com um Golem de Neve enquanto persegue seu alvo também costuma ser fatal.
+
+<b>SOLUÇÃO:</b>
+
+Se percebidos cedo, Golens de Neve podem ser removidos simplesmente aumentando o aquecimento para acelerar o derretimento e bloqueando o acesso fácil a aquecedores e lareiras. Se conseguirem eliminar as fontes de calor da casa, é altamente recomendável utilizar o Serviço de Controle de Pragas da HSH.
+
+@@ 80
+<b>DESCRIÇÃO:</b>
+
+Diabretes de Sabonete são uma subespécie de diabrete conhecida por consumir bactérias e micróbios nocivos. Costumam ocupar banheiros, com a aparência de sabonetes cor-de-rosa, para se alimentar das mãos que os usam. Secretam uma substância parecida com espuma, usada para digerir as refeições.
+
+<b>PERIGO:</b>
+
+Apesar de comerem bactérias, Diabretes de Sabonete muitas vezes transmitem doenças fatais, como a Gripe Feérica, a quem os manuseia, o que os torna um sério risco doméstico.
+
+<b>SOLUÇÃO:</b>
+
+Diabretes de Sabonete são fáceis de remover e descartar com pinças ou outros utensílios de pegar. Identificá-los pode ser difícil, por isso recomenda-se não ter nenhum sabonete em barra em casa, para garantir que sejam identificados e removidos o quanto antes.
+@@ 81
+<b>DESCRIÇÃO:</b>
+
+Árvores de Ramos são organismos parecidos com árvores, de crescimento rápido, que criam raízes num corpo humano. Causam danos estruturais à casa conforme continuam crescendo e geralmente atingem o tamanho máximo em poucos dias. Sabe-se que são provocadas pelo toque de um Spriggan.
+
+<b>PERIGO:</b>
+
+Árvores de Ramos são extremamente letais para os infectados e levam à morte quando atingem certo tamanho. Quem estiver perto de uma Árvore de Ramos enquanto ela cresce em local fechado também corre risco de ferimento ou morte pelos danos estruturais causados.
+
+<b>SOLUÇÃO:</b>
+
+Não há cura para uma Árvore de Ramos. O infectado deve ser posto em quarentena, e os demais ocupantes devem abandonar a casa imediatamente. Em hipótese alguma toque na pessoa infectada ou na substância preta que vaza dela. Comece a procurar um novo lar e providencie o serviço funerário necessário para o indivíduo afetado.
+@@ 82
+<b>DESCRIÇÃO:</b>
+
+Cipós de Ramos são cipós de crescimento rápido que podem tomar uma casa em pouco tempo e bloquear as saídas. Muitas vezes são sinal de que um Spriggan foi provocado.
+
+<b>PERIGO:</b>
+
+Cipós de Ramos não são perigosos por si sós e podem ser cortados com ferramentas comuns de jardinagem. No entanto, como bloqueiam as saídas, podem criar dificuldades quando é preciso sair de casa às pressas, como em caso de alagamento, incêndio ou perseguição por um Spriggan.
+
+<b>SOLUÇÃO:</b>
+
+Cipós de Ramos continuam crescendo enquanto o Spriggan que os criou quiser. Recomenda-se abandonar a casa e mudar-se o quanto antes.
+@@ 83
+<b>DESCRIÇÃO:</b>
+
+Spriggans são pequenos humanoides verdes com o corpo coberto por uma camada parecida com folhas. Raramente são vistos nas casas e vivem principalmente dentro de árvores. No entanto, agem com violência contra moradores quando provocados. Moradores afetados costumam relatar crescimento rápido de cipós dentro e ao redor de casa e a sensação de que as árvores os observam.
+
+<b>PERIGO:</b>
+
+Spriggans são incrivelmente perigosos para humanos quando provocados, e o contato físico com um deles resulta no crescimento de uma Árvore de Ramos dentro da pessoa afetada.
+
+<b>SOLUÇÃO:</b>
+
+Uma vez provocados, Spriggans não podem ser convencidos a ir embora, mas é possível se precaver para não provocá-los. Não remova árvores, flores ou ervas daninhas da sua propriedade. Jamais mate ou cace animais silvestres à vista de casa. Não coma frutas ou vegetais silvestres que cresçam no seu terreno. Considere fazer oferendas de água toda noite, num prato limpo deixado na varanda.
+@@ 84
+<b>DESCRIÇÃO:</b>
+
+Lesmas de Escada são lesmas enormes, do tamanho de um cachorro, que costumam ocupar escadarias e porões. Moradores infestados costumam relatar um resíduo viscoso em degraus ou outras superfícies inclinadas da casa.
+
+<b>PERIGO:</b>
+
+Lesmas de Escada podem ser benéficas para a casa, pois costumam se alimentar de outras pragas, como Camundongos e Hobbs, mas o resíduo viscoso que deixam pode causar escorregões e acidentes perigosos se não for devidamente limpo.
+
+<b>SOLUÇÃO:</b>
+
+Caso queira remover uma Lesma de Escada, basta cercar a escada afetada com uma barreira grossa de sal. NÃO TENTE APLICAR SAL DIRETAMENTE. Depois que a lesma se desidratar sozinha, você pode descartar o corpo.
+@@ 85
+<b>DESCRIÇÃO:</b>
+
+Fogos-Fátuos de Açúcar são uma subespécie invisível de fogo-fátuo conhecida por seu aroma doce, parecido com ameixa, e pela capacidade de influenciar os sonhos e o apetite dos humanos. Moradores afetados costumam relatar um desejo intenso por doces, sonhos com esferas dançantes e desnutrição.
+
+<b>PERIGO:</b>
+
+Fogos-Fátuos de Açúcar podem ser bem perigosos para a saúde por causa da influência sobre a alimentação das vítimas. A exposição prolongada pode causar problemas médicos de leves a graves, indo de cáries e diabetes até a inanição.
+
+<b>SOLUÇÃO:</b>
+
+É possível impedir que Fogos-Fátuos de Açúcar influenciem suas vítimas bloqueando o olfato delas. Recomenda-se usar prendedores de nariz ou algo parecido durante o sono até que o Fogo-Fátuo de Açúcar vá embora sozinho.
+

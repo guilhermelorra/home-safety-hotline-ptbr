@@ -1,0 +1,184 @@
+@@ 0
+Introdução
+@@ 1
+Oi! Eu sou Nick Lives, criador de Home Safety Hotline. Se você está aqui lendo isto, espero que signifique que se envolveu com o jogo o bastante para ter curiosidade sobre o desenvolvimento. Se for o caso, veio ao lugar certo!
+
+Esta é uma espiada na arte do jogo, no processo de desenvolvimento e em toda a bagunça humana que isso envolve. Espero que você goste deste olhar detalhado (e, admito, um tanto autoindulgente) sobre o que foi preciso para Home Safety Hotline se tornar o jogo que é hoje.
+@@ 2
+Anatomia de um Hobb
+@@ 3
+Depois de desenhar meu primeiro Hobb, me empolguei um pouco no caderno de esboços imaginando diferentes variedades desses carinhas esquisitos e detalhando como funcionariam.
+
+Cabelos e "rostos falsos" diferentes indicariam espécies diferentes e os aproximariam dos visuais de goblin narigudo que todo mundo conhece.
+@@ 4
+Fadas Que Não Acabam Mais
+@@ 5
+Não demorou para eu mergulhar fundo na Wikipédia, descobrir ainda mais histórias de seres feéricos e começar a interpretá-las sob a ótica da minha nova filosofia de design, tratando cada criatura como se fosse apenas algum tipo de animal bizarro.
+@@ 6
+Liberdades Criativas
+@@ 7
+A ideia dos Trolls "infláveis" veio de uma mistura entre o folclore dos Trolls e o dos Spriggans, que seriam criaturas pequenas capazes de crescer até um tamanho enorme.
+
+Quando li isso, lembrei dos baiacus e ri tentando imaginar como seria uma criatura dessas "murcha". Dei essa habilidade aos Trolls porque o folclore costuma retratá-los como grandes demais para entrar na casa das pessoas, e os Spriggans já pareciam ter muitas características marcantes.
+@@ 8
+Por Que Eu Faço Isso Comigo
+@@ 9
+Ao desenhar monstros, muitas vezes eu precisava pintar o monstro inteiro para certas poses parecerem corretas, para depois apagar partes dele, escondendo-o atrás de algum móvel ou desfocando-o até sumir.
+
+E, claro, no fim eles seriam esmagados em pixels minúsculos de qualquer jeito. Menos é mais, afinal, mas eu ainda precisava desenhar o "mais" para chegar lá.
+@@ 10
+Sustos Bobos
+@@ 11
+Muita coisa boba e idiota me assusta. Por isso, humor e terror às vezes podem parecer a mesma coisa.
+
+Quando li as histórias do "Pooka", que finge ser um cavalo só para derrubar as pessoas e assustá-las por diversão, pensei em qual seria o equivalente moderno dentro de casa, e na hora lembrei daquelas fotos virais de cachorrinhos encarando os donos de um jeito sinistro.
+
+Este é o resultado, e talvez seja a conquista artística de que mais me orgulho.
+@@ 12
+Problema de Gnomo
+@@ 13
+Estes gnomos em particular talvez tenham sido os que mais sofreram com a perda de qualidade de imagem em comparação com as pinturas, então aqui estão eles em toda a sua glória em alta definição.
+
+Dá uma olhada. Olha só esses carinhas.
+@@ 14
+Cadê o Spriggan?
+@@ 15
+O Spriggan talvez seja, de longe, a criatura mais difícil de achar. Durante todo o desenvolvimento, pedi aos testadores que tentassem encontrá-lo. Ninguém encontrou o Spriggan. Eu poderia considerar isso uma falha minha como designer, mas em vez disso deixei como estava no produto final. Entenda como quiser.
+@@ 16
+Troll em Foco
+@@ 17
+O Troll é outra criatura que pintei com muito mais detalhes antes de desfocá-lo até não poder mais. Então aqui está ele em toda a sua glória enrugada e murcha.
+
+Para o seu deleite.
+@@ 18
+Brincando de Boggart
+@@ 19
+O Boggart talvez seja a criatura mais tradicionalmente assustadora que desenhei para a HSH, com seu estranho rosto quase humano e sua figura longa e esguia.
+
+Depois de ler sobre o folclore do Boggart e descobrir que ele é meio que um antepassado do nosso Bicho-Papão moderno, pareceu justo deixá-lo mais macabro, à moda tradicional.
+@@ 20
+Sujeito Desgrenhado
+@@ 21
+O Gnomo do Lixo foi inspirado na sugestão de um fã, descrita como "o Oscar, aquele rabugento da lata de lixo, só que pior". A ideia de uma criatura com jeito de boneco de espuma, boca grande e que mora no lixo era divertida demais para deixar passar.
+
+Para criar o Gnomo do Lixo, peguei uma foto de um guaxinim e reorganizei os olhos e a cabeça para chegar ao nosso amiguinho desgrenhado. De novo, é outra criatura em que criei mais do que aparece no resultado final.
+@@ 22
+Influências
+@@ 23
+Quando eu tinha uns 10 ou 12 anos, minha avó me deu um Manual dos Monstros de Dungeons & Dragons que achou num brechó. Eu me apaixonei pelo livro na hora, mesmo sem fazer ideia de para que servia. Vivia vasculhando as páginas, aprendendo tudo o que podia sobre as suas muitas, muitas criaturas imaginativas.
+
+Desde que comecei a desenvolver jogos, sempre quis fazer um sobre a pura alegria que eu sentia folheando um bestiário. Muitos jogos já tiveram bestiários, mas raramente é importante lê-los com atenção.
+@@ 24
+Fichas Que Se Escrevem Sozinhas
+@@ 25
+Para arranjar fotografias para as fichas, eu navegava por bancos de fotos de uso livre (CC0) procurando imagens que parecessem perfeitas para encaixar um monstro no Photoshop. Mas de vez em quando esbarrava numa foto tão intrigante por si só que me inspirava a escrever uma ficha para ela do jeito que estava.
+
+Esta foto, por exemplo, de Tasha Kamrowski, me cativou na hora e inspirou sozinha a ficha da "Ninfa de Espelho". Mudei o tom da pele para aumentar um pouco o fator arrepio, mas fora isso a foto está sem alterações.
+@@ 26
+Escondido à Vista de Todos
+@@ 27
+Fazer as pessoas desconfiarem de objetos comuns em casa é bem engraçado e bem sinistro ao mesmo tempo, e as fichas sugeridas por fãs, Diabrete de Sabonete e Gnomo de Lavanderia, demonstram isso muito bem.
+@@ 28
+Carinhas Serelepes
+@@ 29
+O visual dos Diabretes foi pensado como uma mistura de pernilongo com os desenhos mais tradicionais de fada. Em geral tenho medo da maioria dos insetos voadores, então queria que a ideia de ter uma fadinha em casa desse calafrios em gente como eu.
+@@ 30
+Você É um Bruxo
+@@ 31
+O Resquício de Feiticeiro é, na verdade, uma foto editada minha usando uma máscara de Halloween da minha infância e uma fantasia barata de vampiro que sobrou de outros Halloweens. Me achei fofo, talvez apague depois.
+@@ 32
+Bestiário
+@@ 33
+Minha primeira tentativa de criar um jogo baseado no meu amor por bestiários foi um jogo apropriadamente chamado Bestiary: um jogo de fantasia em que você seria um pesquisador, testando cadáveres de monstros com vários instrumentos mágicos para tentar escrever uma ficha de bestiário precisa sobre eles, anotando propriedades pelo caminho.
+
+Esse protótipo nunca passou muito da fase conceitual; estas artes conceituais e uma interface interativa rudimentar foram o máximo a que cheguei. Eu não estava totalmente satisfeito com essa direção, pois exigia muita arte, parecia genérica demais e pouco lembrava a atividade que a inspirou.
+@@ 34
+Nova Magia
+@@ 35
+Pulando um tempo para a frente, minha esposa e eu acabamos conseguindo emprego como atores num parque temático de fantasia local chamado "Evermore Park", no qual ela interpretava uma fada brincalhona e eu dava voz e manipulava um monstro enorme chamado "O Rei Feérico".
+
+O parque dava muita liberdade de improviso aos atores, e minha esposa e eu acabamos exercitando bastante a criatividade lá. Todos os dias criávamos histórias na hora para os visitantes e improvisávamos cenas com outros atores.
+
+Com o tempo, muitos atores saíram ou foram dispensados, mas o parque deixou um vazio criativo considerável em muita gente que trabalhou lá, inclusive em mim. Conforme o tempo passava, eu sentia muita falta de atuar e improvisar com outros atores, e do desafio criativo constante, mas recompensador, de tecer histórias e construir mitologias de improviso.
+@@ 36
+1-800-BESTIARY
+@@ 37
+Durante a pandemia, com tudo parecendo cada vez mais sombrio e solitário, escrevi um novo documento de design chamado "1-800-BESTIARY", um jogo sobre atender ligações de um disque-ajuda que receita soluções para vários tipos de infestação de monstros.
+
+A esperança era que, com a ideia das ligações, eu conseguisse arrastar um monte de amigos atores para esse projeto divertido e rápido, e talvez todos nós pudéssemos reacender um pouco daquela faísca criativa. (E eu finalmente mataria minha vontade de infância de fazer um bestiário.)
+
+Infelizmente, surgiram outras prioridades com outros projetos que eu desenvolvia, e 1-800-BESTIARY ficou na gaveta por mais três anos.
+@@ 38
+Terror Analógico
+@@ 39
+No fim de 2022, lancei um jogo de terror chamado NiGHT SIGNAL, que eu vinha tentando terminar havia alguns anos, e embora não tenha ido muito bem financeiramente, ele com certeza pareceu tocar o pessoal nas seções de comentários do YouTube.
+
+Como sou um ser humano fraco e carente de validação, é claro que li cada um dos comentários conforme chegavam. Via algumas pessoas dizendo que NiGHT SIGNAL lembrava uma coisa chamada "terror analógico". Cedi à curiosidade e comecei a descer pela toca do coelho do "terror analógico".
+
+Mais uma vez, me apaixonei na hora. Ali estava um subgênero de terror incrivelmente fascinante, transbordando criatividade no seu jeito indireto de contar histórias, tudo embrulhado numa estética nostálgica e reconhecível de imediato.
+
+Gemini Home Entertainment em particular logo virou um dos meus favoritos, com sua abordagem mais contida de apresentar horrores com toda a naturalidade, enterrados em vídeos informativos sobre assuntos banais como vida selvagem e acampamento.
+@@ 40
+Os Arquivos Lunares
+@@ 41
+Durante meu recém-descoberto caso de amor com o terror analógico, em algum momento percebi que o gênero combinaria perfeitamente com o conceito de jogo de 1-800-BESTIARY, e na mesma hora ressuscitei a proposta e comecei a montar um protótipo funcional.
+
+Decidi rápido por uma interface inspirada no Windows 95, já que o terror analógico vivia evocando formatos de mídia dos anos 90, e esse parecia o único equivalente digital natural. Fiz apenas esta prova de conceito rápida antes de construir a interface na engine e ir refinando a partir dali.
+
+O novo título provisório era "Lunar Archives" (Arquivos Lunares), pois decidi de início que o novo conceito giraria em torno de alienígenas. Naquela época, a ideia era que os alienígenas/monstros poderiam vir de qualquer lugar do mundo, já que isso abria o maior número de possibilidades criativas. Mas tive dificuldade para inventar monstros interessantes num cenário tão amplo, e ainda não dava medo ler sobre um monstro que mora bem longe de mim.
+@@ 42
+Mora na Sua Casa
+@@ 43
+As fichas do bestiário pareciam precisar cada vez mais de um toque pessoal para assustar, então decidi que todos os monstros deveriam ser coisas que moram na sua casa. Por curiosidade, um dia perguntei à minha esposa se ela conhecia algum folclore sobre monstros que moram em casa. A resposta foi: goblins.
+
+Ah, MAS COM CERTEZA. Agora sim estamos falando.
+
+Todo animado, peguei um dos meus cadernos de esboços para rabiscar uns goblinzinhos esquisitos e a nova ideia de título, mais adequada.
+@@ 44
+Brincando de Goblin
+@@ 45
+Assim que comecei a ler sobre o folclore dos goblins domésticos, me senti criança de novo, e as ideias de monstros começaram a jorrar.
+
+O primeiro design de monstro que fiz foi esta primeira foto de um Hobb. Mergulhei direto no Photoshop e comecei a pintar minha interpretação de um pequeno goblin numa fotografia de uma sala, no estilo Trevor Henderson. Dei a ele tufinhos como os dos bonecos troll e duas fendas simples como olhos, tentando evocar um espírito à la Guillermo del Toro: pé no chão, assustador, mas fantasioso.
+@@ 46
+O Figurino da Carol Feérica
+@@ 47
+O figurino da Carol Feérica também foi montado pela própria Kortney, usando tela envelhecida, musgo artificial, uma saia preta envelhecida e, para arrematar, uma coroa feita de gravetos e folhas artificiais.
+@@ 48
+Ofertas Exclusivas
+@@ 49
+A ideia dos "Cupons" surgiu depois que recebi comentários de jogadores da demo pedindo mais motivação para jogar bem, já que jogar mal rendia conteúdo mais interessante na forma das ligações de consequência.
+
+Pensei que descontos inúteis para funcionários em produtos da HSH seriam um conteúdo engraçado, mas cheio de história, como incentivo para pontuações altas, e baseei o visual das imagens dos produtos nos comerciais de televendas dos anos 90.
+@@ 50
+A Coroa da Promoção
+@@ 51
+A Coroa da Promoção foi um adereço único que montei com cola quente e vários materiais de loja de artesanato, incluindo uma pequena guirlanda, gravetinhos curvos e cogumelos falsos.
+
+Como o jogador está recebendo apenas a primeira promoção, os materiais são todos mais rústicos e comuns que os da coroa mais luxuosa usada pela Carol Feérica.
+@@ 52
+A Maquiagem da Carol Feérica
+@@ 53
+Além de interpretar Carol, Kortney também criou a maquiagem e o visual final com figurino da "Carol Feérica" na cena de encerramento do jogo, retratando Carol em sua forma mais verdadeira e antiga.
+
+Nas palavras da própria Kortney: "Quero parecer uma bruxa do pântano de respeito."
+@@ 54
+Um Final de Rato
+@@ 55
+Originalmente, o final de "fim de jogo" era bem mais simples e direto: Carol demitia o jogador e apagava a memória dele antes de mandá-lo embora.
+
+Depois que o final da "Promoção" foi escrito, decidimos inventar algo um pouco mais fantasioso para o fim de jogo, que combinasse melhor com o mundo da HSH. Inspirados em "As Bruxas", de Roald Dahl, tivemos a ideia de que Carol deveria transformar o jogador num camundongo.
+
+Na manhã da filmagem, modelei estes adereços com argila de secagem ao ar, pintei com tinta acrílica e colei às pressas um pouco de pelo artificial de loja de artesanato. David então os segurou na frente da câmera enquanto eu filmava o final no chão da minha sala.
+@@ 56
+Decifra-me
+@@ 57
+Originalmente, o jogador recebia a promoção no fim do turno de sábado, mas parecia um pouco abrupto passar de um dia de trabalho até então "normal" para o final fantástico do jogo no espaço de uma única ligação.
+
+Depois de um pouco de troca de ideias, acabamos criando um dia dedicado à "Provação Final", em que você receberia ligações de figuras encapuzadas e enigmáticas testando seu conhecimento com charadas, tudo sem acesso ao banco de dados.
+@@ 58
+No Ritmo Certo
+@@ 59
+Quando o final do jogo foi escrito, para que a música pudesse ser composta desde cedo, criamos este storyboard animado rudimentar, ou "animatic", para ditar o ritmo e a estrutura do final, de modo que a música fosse escrita para ele.
+
+Mais tarde, o animatic e a música também serviriam para guiar o ritmo da filmagem em si, com David gritando as deixas certas enquanto filmávamos.

@@ -1,0 +1,233 @@
+@@ 86
+<b>DESCRIÇÃO:</b>
+
+Diabretes do Chá são uma subespécie de diabrete que se alimenta de chá e de restos de folhas de chá. Moradores infestados costumam relatar dejetos parecidos com folhas e sons de asas batendo perto da cozinha.
+
+<b>PERIGO:</b>
+
+Diabretes do Chá não são diretamente perigosos para humanos, mas transmitem várias doenças mortais, inclusive a fatal Gripe Feérica, e devem ser removidos o quanto antes.
+
+<b>SOLUÇÃO:</b>
+
+Diabretes do Chá podem ser removidos com vários pesticidas e armadilhas domésticas comuns, desde que a isca sejam folhas de chá. Para evitar novas infestações, lave sempre xícaras, chaleiras e canecas após o uso.
+@@ 87
+<b>DESCRIÇÃO:</b>
+
+Cupins são pequenos insetos conhecidos por consumir matéria vegetal em decomposição, principalmente madeira. Moradores com infestação de cupins costumam relatar tinta descascando, pequenos furos no drywall ou tábuas rangendo.
+
+<b>PERIGO:</b>
+
+Cupins são inofensivos para humanos por si sós, mas os danos que causam à estrutura de uma casa podem ser fatais a longo prazo, e eles devem ser removidos o quanto antes.
+
+<b>SOLUÇÃO:</b>
+
+Cupins podem ser removidos com pesticidas comuns, mas o tratamento precisa ser completo e destruir a colônia inteira. Do contrário, eles se reproduzem rápido e retomam a atividade. É altamente recomendável utilizar o serviço de Remoção Profissional de Cupins da HSH.
+@@ 88
+<b>DESCRIÇÃO:</b>
+
+Carrapatos são aracnídeos muito pequenos que se alimentam do sangue de humanos ou animais, encontrados principalmente em capim alto. Agarram-se aos hospedeiros, muitas vezes sem serem vistos, e enterram a cabeça na carne da vítima. Os hospedeiros costumam relatar sintomas como febre, dor de cabeça e calafrios.
+
+<b>PERIGO:</b>
+
+Carrapatos são extremamente perigosos para humanos porque transmitem diretamente várias doenças, como a doença de Lyme, e podem provocar outras pragas domésticas mais perigosas.
+
+<b>SOLUÇÃO:</b>
+
+Embora seja possível eliminar carrapatos com pesticidas comuns depois que invadem a casa, já será tarde para evitar as doenças que tenham transmitido. Em vez disso, impeça que entrem, tratando a área ao redor com pesticidas e mantendo o gramado aparado e sem mato.
+@@ 89
+<b>DESCRIÇÃO:</b>
+
+Fogos-Fátuos do Tempo são uma subespécie de fogo-fátuo que aparece como luzes fracas, parecidas com velas, de semblante amigável. São conhecidos por deslocar temporariamente objetos e pessoas no tempo, e são mais ativos à noite. Moradores que passaram por eles costumam relatar uma nova gratidão pela vida, vontade de se tornar alguém melhor ou um imenso pavor existencial.
+
+<b>PERIGO:</b>
+
+A tendência dos Fogos-Fátuos do Tempo ao deslocamento temporal, embora às vezes benéfica, muitas vezes causa ansiedade ou estresse intensos em quem testemunhou o próprio destino.
+
+<b>SOLUÇÃO:</b>
+
+Fogos-Fátuos do Tempo vão embora sozinhos no decorrer de uma única noite, e nenhuma outra medida é necessária.
+
+@@ 90
+<b>DESCRIÇÃO:</b>
+
+Hobbs de Privada são uma subespécie de Hobb conhecida por morar dentro de vasos sanitários. Usam rostos falsos e têm dois tufos separados de cabelo ralo, um de cada lado da cabeça. Como a maioria dos Hobbs, costumam limpar o lar quando estão ativos à noite, deixando o vaso que habitam quase impecável.
+
+<b>PERIGO:</b>
+
+Hobbs de Privada não são perigosos por si sós, mas sua presença física dentro do vaso pode, com o tempo, causar problemas de encanamento, como vazamentos ou entupimentos. Como qualquer outro Hobb, também são capazes de metamorfose.
+
+<b>SOLUÇÃO:</b>
+
+Hobbs de Privada não podem ser removidos depois que se instalam. Para evitar perigos maiores, medidas para impedir a metamorfose devem ser tomadas o quanto antes. Recomenda-se deixar um ovo perto do vaso toda noite antes de dormir.
+@@ 91
+<b>DESCRIÇÃO:</b>
+
+Gnomos do Lixo são uma subespécie de gnomo com pelagem grossa marrom-acinzentada, olhos de sapo e bocas enormes e escancaradas. Procuram lixeiras e se enfiam nelas em busca de comida e abrigo. Moradores com Gnomos do Lixo costumam relatar cheiro de ovo podre, grandes tufos de pelo pela casa, latas de lixo tombadas e estalos altos de mastigação à noite.
+
+<b>PERIGO:</b>
+
+Gnomos do Lixo são muito territoriais depois de instalados. Embora a mordida não seja fatal, muitas vezes causa situações inconvenientes e dolorosas, como a perda de um dedo ou do nariz, na hora de jogar o lixo fora ou tirar o saco da lixeira. Também podem transmitir doenças mortais, como raiva ou tétano.
+
+<b>SOLUÇÃO:</b>
+
+Para impedir que um Gnomo do Lixo se instale no seu lixo, recomenda-se não deixar lixo parado em casa por mais de um ou dois dias, pois o olfato deles é muito sensível. Para remover um Gnomo do Lixo de vez, é altamente recomendável utilizar o Serviço de Remoção de Pragas da HSH.
+@@ 92
+<b>DESCRIÇÃO:</b>
+
+Gnomos Viajantes são uma subespécie de gnomo altamente invasora, conhecida por se esconder na bagagem de viajantes desavisados para chegar a novos lares. São encontrados principalmente em regiões do planeta com muitas florestas.
+
+<b>PERIGO:</b>
+
+Gnomos Viajantes podem afetar a casa de várias formas. Muitas vezes criam grandes jardins dentro do novo lar, deixando para trás terra, plantas e pragas comuns de área externa. Além de introduzir várias pragas perigosas, esses jardins podem causar problemas de fundação se continuarem crescendo sem controle.
+
+<b>SOLUÇÃO:</b>
+
+Borrifar pesticidas e mata-mato dentro de casa pode frustrar os planos de jardinagem de um Gnomo Viajante, que então esperará uma nova oportunidade de viajar para um lugar melhor. Para incentivá-lo a se mudar, convide outras pessoas para se hospedar em sua casa, criando novas oportunidades para ele se esconder na bagagem das visitas.
+@@ 93
+<b>DESCRIÇÃO:</b>
+
+Trolls são criaturas noturnas gigantes, de 3,60 metros de altura, que normalmente não são vistas dentro de casa. Durante o inverno, porém, eles desinflam o corpo para caber nas casas e roubar coisas quentes, como cobertores ou peças de roupa. Moradores infestados por um Troll costumam relatar roupas sumidas ou ouvir sons agudos de ar escapando no meio da noite.
+
+<b>PERIGO:</b>
+
+Trolls são muito perigosos para humanos quando levam susto, pois conseguem inflar o corpo até os 3,60 metros em questão de segundos. A pele deles, apesar de flexível, é incrivelmente resistente e, quando totalmente inflados, arrebentam o teto da maioria das casas, causando danos materiais e ferindo quem estiver por perto. <b>Jamais se aproxime de um Troll.</b>
+
+<b>SOLUÇÃO:</b>
+
+Um Troll ativo vai embora até de manhã, depois de garantir seu saque. Recomenda-se instalar repelentes, como luzes UV, para evitar novas invasões.
+@@ 94
+<b>DESCRIÇÃO:</b>
+
+O Crepúsculo é um fenômeno anual recorrente conhecido por se alimentar de medo e sofrimento. Se conseguir saciar esses desejos enquanto estiver em nossa proximidade cósmica, passará a consumir todas as coisas que habitam acima e abaixo do solo.
+
+<b>PERIGO:</b>
+
+O Crepúsculo é uma grave ameaça existencial a todos os seres vivos enquanto encontrar alimento suficiente. Deve-se evitar a todo custo que sua fome seja saciada.
+
+<b>SOLUÇÃO:</b>
+
+O Crepúsculo deve ser mantido longe do que deseja, a todo custo, até que passe. Para impedir que se alimente, todo tipo de medo, agonia e sofrimento deve ser evitado ou amenizado sempre que possível nos dias de sua proximidade, entre 21 e 25 de dezembro. Também se recomenda espalhar o máximo possível de alegria, festa e animação nesse período.
+@@ 95
+<b>DESCRIÇÃO:</b>
+
+Fungos Unicórnio são um fungo raro em forma de chifre que cresce na cabeça de mamíferos peludos e animais de estimação. Muitas vezes afetam o temperamento dos animais, atraindo-os para o solo. Moradores costumam relatar que os bichos cavam furiosamente dentro ou ao redor da casa.
+
+<b>PERIGO:</b>
+
+Fungos Unicórnio não fazem mal direto a humanos, mas podem levar a outros problemas domésticos, como assoalho quebrado, plantas arrancadas ou o despertar de outras coisas abaixo do solo.
+
+<b>SOLUÇÃO:</b>
+
+Fungos Unicórnio somem sozinhos após alguns meses sem tratamento, mas também podem ser tratados com crioterapia ou removidos cirurgicamente, se houver pressa. Para evitar que surjam, dê banho no animal regularmente, em especial depois de atividades ao ar livre.
+@@ 96
+<b>DESCRIÇÃO:</b>
+
+Resquícios de Feiticeiro são uma presença residual muitas vezes deixada por antigos Feiticeiros, habitando principalmente casas antigas, castelos ou moradias subterrâneas. Moradores que os vivenciam costumam relatar objetos se movendo sozinhos, sussurros hostis de advertência ou vultos barbudos em superfícies reflexivas.
+
+<b>PERIGO:</b>
+
+Resquícios de Feiticeiro, embora sejam uma presença hostil, são meros ecos do que já foram e geralmente inofensivos. No entanto, sua capacidade de manipular pequenos objetos pode ser perigosa para moradores menos cautelosos.
+
+<b>SOLUÇÃO:</b>
+
+É possível expurgar o resquício com uma Pedra Seelie, mas a jornada para obter uma é longa, arriscada e não recomendada. Se um Resquício de Feiticeiro se mostrar perigoso ou inconveniente demais, é altamente recomendável que os moradores simplesmente se mudem.
+@@ 97
+<b>DESCRIÇÃO:</b>
+
+Fungos Assobiadores são pequenas formações parecidas com cogumelos, com muitos furinhos no chapéu, que costumam brotar por frestas e rachaduras do drywall. Moradores infestados costumam relatar um "assobio" dissonante vindo das paredes.
+
+<b>PERIGO:</b>
+
+ATENÇÃO: Se algum dia ouvir Fungos Assobiadores "cantando" em harmonia, evacue sua casa imediatamente. Eles raramente são perigosos para humanos, mas seu crescimento pode causar problemas de fundação.
+
+<b>SOLUÇÃO:</b>
+
+Se os Fungos Assobiadores "cantarem" em harmonia, evacue a casa imediatamente e não volte por motivo algum. Caso contrário, podem ser removidos com mata-mato comum ou utilizando o Serviço de Remoção de Fungos da HSH. Para evitar uma infestação, certifique-se de que não haja rachaduras abertas em casa.
+@@ 98
+<b>DESCRIÇÃO:</b>
+
+Wights são ex-humanos deformados que foram expostos aos efeitos dA Caçada e apresentam uma variedade de infelizes configurações corporais. São conhecidos pelo comportamento violento, selvagem e imprevisível. Moradores que os encontram costumam relatar sons de gorgolejo, tosse ou pigarro.
+
+<b>PERIGO:</b>
+
+Wights são altamente perigosos e tentam morder ou ferir de outras formas a maioria dos humanos e animais assim que os veem. A velocidade e a força variam muito, mas a maior parte dos encontros diretos é fatal.
+
+<b>SOLUÇÃO:</b>
+
+Wights em geral vivem muito pouco e costumam morrer sozinhos, normalmente em até 48 horas, devido aos problemas médicos que sua configuração corporal lhes impõe. Wights mais persistentes podem ser removidos com qualquer objeto cortante que esteja à mão, armas de fogo registradas ou pelo Serviço de Controle de Pragas da HSH.
+@@ 99
+<b>DESCRIÇÃO:</b>
+
+Diabretes do Vinho são uma subespécie de diabrete conhecida por consumir vinho. São pequenas criaturas aladas, de olhos grandes e pele translúcida que muitas vezes fica vermelha enquanto se alimentam. Têm uma longa probóscide que usam para beber. Moradores infestados costumam relatar taças quebradas e vinho com gosto e cheiro de podre.
+
+<b>PERIGO:</b>
+
+Diabretes do Vinho não são diretamente perigosos para humanos, mas transmitem várias doenças mortais, inclusive a fatal Gripe Feérica, e devem ser removidos o quanto antes.
+
+<b>SOLUÇÃO:</b>
+
+Diabretes do Vinho podem ser removidos com vários pesticidas e armadilhas domésticas comuns, desde que a isca seja vinho. Para evitar novas infestações, lave sempre taças e recipientes de vinho imediatamente após o uso.
+@@ 100
+<b>DESCRIÇÃO:</b>
+
+Pelagem de Inverno é um vírus sazonal altamente contagioso que causa o rápido crescimento de fios brancos, parecidos com cabelo, no rosto, no corpo e nos olhos do infectado. A cobertura total costuma ocorrer nas primeiras 48 horas após a infecção. É mais comum em mamíferos e contraída por contato direto com infectados.
+
+<b>PERIGO:</b>
+
+A cegueira causada pela Pelagem de Inverno pode criar condições mais perigosas e reduzir a qualidade de vida dos infectados. Ela também atrai outras pragas perigosas, como diversos tipos de carrapatos e pulgas.
+
+<b>SOLUÇÃO:</b>
+
+Depois que a Pelagem de Inverno termina de crescer, pode ser amenizada com qualquer equipamento tradicional de barbear, como lâminas, para reduzir a chance de atrair carrapatos ou pulgas. O infectado deve ser mantido em quarentena por tempo indeterminado para não espalhar o vírus.
+
+@@ 101
+<b>DESCRIÇÃO:</b>
+
+Secreções de Madeira são uma substância líquida, rosa e viscosa que às vezes se forma na madeira maltratada. Pingam de materiais de madeira, como móveis ou paredes, formando poças pegajosas.
+
+<b>PERIGO:</b>
+
+Secreções de Madeira podem ser mortais para humanos, causando, se ingeridas, uma rápida translação da carne. Mantenha animais e crianças longe das secreções a todo custo, pois o mau cheiro é percebido por eles como um aroma doce, de bala, o que os torna especialmente propensos a ingeri-las por acidente.
+
+<b>SOLUÇÃO:</b>
+
+Uma vez iniciadas, as secreções de madeira continuam indefinidamente. Para eliminar o perigo, a madeira problemática deve ser totalmente substituída. Para evitar que a madeira entre em estágio de secreção, cuide bem das peças de madeira da casa e evite arranhar, bater ou esmurrar superfícies de madeira. Jamais xingue ou grite com a madeira.
+@@ 102
+<b>DESCRIÇÃO:</b>
+
+Gatos de Yule são grandes criaturas felinas conhecidas por rondar áreas povoadas de grande altitude durante o inverno. Alimentam-se principalmente de diversos têxteis e tecidos. Moradores que os encontram costumam relatar sibilos, rosnados, grandes pegadas na neve e o sumiço de roupas ou vizinhos.
+
+<b>PERIGO:</b>
+
+A dieta de tecidos dos Gatos de Yule pode ser bem perigosa para moradores vestidos que cruzem seu caminho e, devido ao tamanho e à velocidade deles, a maioria dos adultos e crianças não sobrevive a esse tipo de encontro. A força dos Gatos de Yule também permite que arrombem casas com facilidade em busca de comida quando estão com muita fome, danificando portas e janelas.
+
+<b>SOLUÇÃO:</b>
+
+Se houver suspeita de um Gato de Yule ativo na região, os moradores devem agir rápido e deixar vários tecidos e panos do lado de fora, a uma distância segura de casa. Recomenda-se entregar esses tecidos completamente sem roupa.
+
+@@ 103
+<b>DESCRIÇÃO:</b>
+
+Bodes de Yule são aparições em forma de bode que às vezes ocorrem numa casa durante o inverno. Moradores costumam relatar coincidências estranhas, silhuetas de bodes pela casa e balidos imaginários.
+
+<b>PERIGO:</b>
+
+Bodes de Yule não fazem mal direto a humanos nem animais, mas sua presença prolongada muitas vezes causa paranoia ou privação de sono nos moradores, o que pode levar a acidentes domésticos por descuido, como incêndios.
+
+<b>SOLUÇÃO:</b>
+
+Assim que se suspeitar da presença de um Bode de Yule, pode-se fazer uma humilde oferenda de trigo ou palha para apaziguá-lo. Para infestações mais persistentes, recomenda-se utilizar o Serviço de Controle de Pragas da HSH.
+
+@@ 104
+<b>DESCRIÇÃO:</b>
+
+Rapazes de Yule são uma subespécie de gnomo na forma de pequenos humanoides peludos de crânio pontudo, vistos na maioria das vezes viajando em bandos de treze ou mais. Moradores infestados costumam relatar janelas quebradas, comida roubada, sons de coisas batendo ou risadinhas e, mais raramente, o sumiço de animais de estimação ou crianças.
+
+<b>PERIGO:</b>
+
+Rapazes de Yule são inofensivos para adultos, mas podem ser um risco para animais pequenos o bastante para serem comidos e para crianças que tenham atraído a atenção de uma Ogra.
+
+<b>SOLUÇÃO:</b>
+
+Rapazes de Yule costumam ir embora sozinhos quando ficam satisfeitos com o que pegaram. Para impedir que entrem, os moradores podem tapar as janelas com tábuas e fechar aberturas grandes o bastante, como chaminés, mas na maioria dos casos isso é altamente desaconselhável.
+

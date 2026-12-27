@@ -1,0 +1,320 @@
+@@ 0
+Me ajude!
+@@ 1
+Preciso de assistência.
+@@ 2
+Preciso de ajuda!
+@@ 3
+Me mandaram ligar pra esse número. Pode me ajudar?
+@@ 4
+Não sei o que fazer.
+@@ 5
+Oi, você pode me ajudar?
+@@ 6
+Por favor, você precisa me ajudar.
+@@ 7
+Preciso de socorro!
+@@ 8
+Preciso de um conselho!
+@@ 9
+Preciso da sua experiência no assunto.
+@@ 10
+Por favor, rápido.
+@@ 11
+Me diga o que fazer o quanto antes.
+@@ 12
+Preciso saber o que fazer!
+@@ 13
+Por favor, me diga o que fazer!
+@@ 14
+Preciso descobrir o que fazer, e rápido!
+@@ 15
+Por favor, me ajude a descobrir o que fazer!
+@@ 16
+O que eu faço??
+@@ 17
+Me mande informações, e rápido!
+@@ 18
+Preciso resolver isso o quanto antes.
+@@ 19
+Me diga o que eu tenho que fazer sobre isso.
+@@ 20
+Acho que um ladrão invadiu a minha casa! Ouvi um barulho ontem à noite e agora a minha louça sumiu!
+@@ 21
+Vi o que parecia ser uma criança andando pela minha casa ontem à noite! Roubou comida e depois deixou pra trás um tipo de boneca.
+@@ 22
+Estão vindo uns barulhos esquisitos do meu sótão. Parece alguma coisa batendo no chão lá em cima.
+@@ 23
+Alguma coisa explodiu em mim! Eu estava guardando umas antiguidades lá em cima, virei o canto e levei uma rajada de teias de aranha.
+@@ 24
+Tem um cipó vermelho estranho, que nunca vi antes, brotando do chão perto da minha casa. O que é isso?
+@@ 25
+Preciso de alguém que conserte telhado pro meu pai, ele parece estar delirando. Ele me ligou enquanto mexia no telhado e ouvi que quase caiu lá de cima, falando sem parar do quanto ama as folhas vermelhas.
+@@ 26
+Tem alguma coisa no meu sótão! Fico ouvindo uns arranhões e estou achando umas bolinhas estranhas na ventilação.
+@@ 27
+Estou ouvindo alguma coisa batendo asas no nosso porão! Minhas garrafas de vinho estão todas quebradas e achei bolinhas secas por todo o chão.
+@@ 28
+Não consigo parar de me coçar. Está tudo vermelho e coçando, por favor, faça isso parar. Já olhei meus lençóis e parecem normais.
+@@ 29
+Não consigo dormir à noite. Toda manhã sinto coceira, não importa quantas vezes eu lave os lençóis.
+@@ 30
+Não consigo dormir à noite, tem alguma coisa errada com a nossa filtragem de ar. Mal consigo respirar, parece que alguma coisa senta no meu peito de noite.
+@@ 31
+Tem alguma coisa na minha casa. Dá pra ouvir alguém chiando de noite, e mal consigo recuperar o fôlego quando ouço.
+@@ 32
+Tem alguma coisa acontecendo com a nossa umidade. Estou acordando com uma sensação de gosma na pele e não consigo me ajeitar de noite.
+@@ 33
+Tem alguma coisa na minha casa! Acordei com marquinhas de mordida pelo corpo todo.
+@@ 34
+Tem alguma coisa no meu sótão! Dá pra ouvir um zumbido lá em cima.
+@@ 35
+Meu pai está tendo uma reação alérgica! Ele estava serrando uma árvore lá fora e agora está coberto de urticária.
+@@ 36
+Não consigo dormir à noite. Mal consigo respirar, e o ar está com cheiro de mofo.
+@@ 37
+Tem alguma coisa no meu banheiro! Alguma coisa está fedendo, e vi uns pontinhos pretos na pia.
+@@ 38
+Meu porão está alagando! Já liguei antes por causa de uma possível invasão no porão e agora acontece isso!
+@@ 39
+Acho que tem alguém me perseguindo dentro de casa. As luzes apagam mais vezes de noite, e alguém fica acendendo meu fogão quando não estou lá.
+@@ 40
+Tem alguma coisa acontecendo no porão. Toda vez que desço pra olhar o aquecedor, começo a sentir cansaço.
+@@ 41
+Meu fogão está fazendo uns barulhos estranhos quando ligo. A família inteira sente tontura sempre que usamos.
+@@ 42
+Estou ouvindo barulhos nas paredes. Não consigo achar de onde vêm, e as ratoeiras não estão funcionando.
+@@ 43
+Ouvi um farfalhar nas minhas paredes! Coloquei armadilhas de formiga pra acabar com isso, mas uma semana depois já estou ouvindo de novo.
+@@ 44
+Tem um cheiro horrível na casa. Está abafado e, por algum motivo, fico achando sapos perto da porta do porão.
+@@ 45
+Estou ficando com tontura andando pela casa. O chão parece desnivelado, e dá pra sentir um cheiro nojento vindo lá de baixo.
+@@ 46
+Estou vendo alguma coisa no escuro lá embaixo. Tem um som de coisa molhada, e parece meio fluorescente.
+@@ 47
+Tem alguma coisa no vão da nossa escada, pingou um negócio molhado no chão e agora meu gato passou mal de lamber.
+@@ 48
+Acho que nossa casa é mal-assombrada. Dá pra ouvir alguém chorando no nosso quarto. É um som abafado e distante, tipo um fantasma.
+@@ 49
+Uma abertura estranha apareceu na nossa casa. Não sei o que tem lá dentro, mas é maior do que deveria ser, e agora não sei onde foram parar nossos sapatos e roupas.
+@@ 50
+Alguém está invadindo a minha casa e fazendo café. Eu não tomo café, mas tem borra por toda a cozinha.
+@@ 51
+Tem alguma coisa na minha casa. Se mexe rápido demais pra eu ver o que é, mas deixa uns pontinhos pretos pra trás.
+@@ 52
+Vi o que parecia ser uma criança na minha casa! Ela se escondeu de mim ontem à noite quando entrei no cômodo pra ver o que fazia tanto barulho. Ainda não consegui achar.
+@@ 53
+Acho que um ladrão invadiu! Ouvi barulhos ontem à noite, mas não achei ninguém quando fui ver. Pelo menos até agora não sumiu nada.
+@@ 54
+Ouvi barulhos vindo da minha penteadeira. Um som de farfalhar, mas não parece que algo tenha feito bagunça lá dentro.
+@@ 55
+Invadiram o escritório particular do meu pai. Ele diz que os papéis não estão como ele deixou.
+@@ 56
+Alguém está me perseguindo! Não consigo ver, mas sei que vem atrás de mim, porque vejo a sombra de relance.
+@@ 57
+Eu vou morrer. Eu sei. Dá pra sentir. Está vindo me pegar. Eu sei que está. Está atrás de mim.
+@@ 58
+Estão crescendo teias pelo meu quarto todo. Coloquei armadilhas de aranha, mas as teias continuam vindo, e são enormes.
+@@ 59
+Não consigo dormir! Toda noite sonho com as coisas crescendo no meu quarto. Eu sei que vai me pegar. Eu sei que está se escondendo. Está crescendo por todo lado.
+@@ 60
+Alguém está cozinhando na minha casa. Deixou um monte enorme de farinha e outras porcarias fedidas na minha pia.
+@@ 61
+Não consigo comer. Tem excrescências, casquinhas e um pó seco por toda a bancada da cozinha.
+@@ 62
+Alguma coisa me mordeu! Não sei o que era, mas agora estou com dor de cabeça, e tem alguma coisa crescendo nos meus poros!
+@@ 63
+As flores estão desabrochando. Dá pra sentir debaixo da minha pele. As raízes estão se espalhando, que beleza eu tenho agora.
+@@ 64
+Minha criança sumiu! Não sei onde pode ter ido parar. Uma hora estava brincando no baú de brinquedos, no instante seguinte não estava mais lá.
+@@ 65
+Minha criança está presa! Dá pra ver dentro da mesinha de centro. Está batendo no vidro, não faço ideia de como foi parar lá dentro.
+@@ 66
+Tem alguma coisa infestando a minha horta! Acho que envenenaram os meus legumes. Estou passando muito mal do estômago.
+@@ 67
+Minha criança está doente! Começamos há pouco a comer de forma mais saudável, e agora diz que está com dor nas costas.
+@@ 68
+Não consigo enxergar! Não consigo enxergar! Perdi a visão!
+@@ 69
+Ouço barulhos estranhos de noite. Ultimamente, quando vamos dormir, escuto uns sons melódicos esquisitos vindo lá de baixo. Já olhei as paredes pra ver se alguém conseguiria entrar, mas não tem nenhuma rachadura nem abertura!
+@@ 70
+Levaram a minha criança! Estava brincando no jardim da última vez que vi, você tem que me ajudar!
+@@ 71
+Meu gato não voltou pra casa! Ele costuma explorar a vizinhança antes de voltar, mas já faz dias que não aparece! Da última vez que vi, estava correndo atrás de um passarinho no jardim!
+@@ 72
+Alguma coisa tentou me agarrar na cama ontem à noite! Pareciam tentáculos finos se enrolando no meu pescoço. Quando acordei, não tinha nada ali.
+@@ 73
+Roubaram as bonecas da minha criança! No meio da noite ela veio correndo e gritando, dizendo que alguma coisa levou as bonecas e depois tentou levar ela também.
+@@ 74
+As paredes do nosso banheiro estão caindo aos pedaços. A parede perto da banheira começou a formar rachaduras grandes na parte de baixo.
+@@ 75
+Acho que tem uma criança selvagem perdida na nossa casa. Vi ontem à noite, com o cabelo todo desgrenhado, estragando as nossas paredes!
+@@ 76
+As paredes do nosso banheiro estão vazando, e está vindo um fedor horrível da pia.
+@@ 77
+Ouço uns assobios estranhos vindo da cozinha. Às vezes também tem umas pancadas violentas quando estamos lavando a louça.
+@@ 78
+Tem alguma coisa na nossa horta. Os legumes começaram a se arrancar sozinhos, mas não vejo nenhum bicho lá fora.
+@@ 79
+Minha horta está arruinada! Tem alguma coisa cavando por baixo e arrancando tudo! As tocas são bem discretas, então é um bichinho difícil de pegar.
+@@ 80
+Alguém está invadindo a minha casa e deixando pra trás seringas usadas e restos de comida!
+@@ 81
+Tem visões e cheiros horríveis por toda parte. Não consigo escapar. Está em todo lugar, consome tudo.
+@@ 82
+Me ajude! Estou sentindo cheiro de fumaça, mas não estou cozinhando nada! Está ficando quente aqui!
+@@ 83
+Minha casa está caindo aos pedaços! Tem uma substância brilhante e ondulante, com um cheiro horrível, consumindo as paredes!
+@@ 84
+O solo é o destino de todos nós. Não nos resta nada além de vermes.
+@@ 85
+Esses insetos não deixam minha avó em paz! Ela está muito doente e isso é a última coisa de que precisa.
+@@ 86
+Fico achando teias no meu porão! Estão se enfiando em todo cantinho!
+@@ 87
+Fico achando teias no meu quarto. São pequenas, mas insistentes!
+@@ 88
+Um vira-lata tristonho deu um jeito de entrar na nossa casa. Está choramingando no armário e não quer sair!
+@@ 89
+Alguma coisa arrebentou o assoalho da nossa casa de baixo pra cima. Tem uma abertura no chão e fico ouvindo algo choramingando dentro de casa.
+@@ 90
+Tem algum tipo de inseto preso na nossa casa! Acho que morreu dentro da lâmpada, porque dá pra sentir cheiro de queimado.
+@@ 91
+Minhas luzes ficam piscando e não sei por quê. O cômodo também começou a ficar com um cheiro ruim.
+@@ 92
+Tem ladrão na minha casa! Está roubando todas as nossas meias, tenho certeza, elas nunca sumiram com tanta frequência.
+@@ 93
+Nossa casa está alagando! A máquina de lavar estava fazendo um chacoalho horrível e agora está vazando pelo chão todo!
+@@ 94
+Fomos roubados! Levaram toda a prataria da família, e acho que machucaram meu avô, que é veterano de guerra!
+@@ 95
+Tem alguma coisa estragando a nossa caldeira! Está cheia de buracos e a fiação foi toda roída.
+@@ 96
+Acabei de voltar de férias e descobri que alguém roubou todas as nossas preciosas fotos de família!
+@@ 97
+Minha criança não sumiu! Eu sei que eu tinha uma criança! Eu sei que tinha! Só não consigo lembrar como ela era...
+@@ 98
+Tem alguma coisa no nosso porão. Deu pra ver correndo no escuro. Deixou umas fezes redondinhas pra trás.
+@@ 99
+Alguma coisa está roendo um buraco na parede. Dá pra ver as marcas dos dentinhos nojentos.
+@@ 100
+Aquilo me fez olhar! Me fez olhar e agora não consigo mais me ver!
+@@ 101
+Tem alguém lá fora me chamando. Não vi o rosto. Fica pedindo que eu olhe.
+@@ 102
+Tem alguma coisa no nosso jardim! Deixa uns montinhos de terra pra trás, então sei que está lá fora.
+@@ 103
+Alguma coisa está comendo todas as joaninhas importadas do meu jardim! Acho que tem a ver com os montes de terra no quintal.
+@@ 104
+Tem uma espécie de porta na nossa adega... A sensação é quase de que a culpa é minha...
+@@ 105
+Não sei como voltar pra minha vida. Esta não é a minha vida! Não foi esta a vida que escolhi!
+@@ 106
+Dá pra ouvir alguma coisa respirando de noite. Parece que está me observando...
+@@ 107
+Ando tendo pesadelos repetidos com alguém me observando. Parece que continuo vendo mesmo quando abro os olhos. É pequeno, mas respira pesado.
+@@ 108
+Alguém lá fora está pedindo pra eu sair. Quer que eu vá atrás... diz que é uma grande oportunidade.
+@@ 109
+Não consigo dormir à noite. Tem uma luz brilhando do lado de fora da janela e ouço alguém falando. Não escuto muito bem, mas acho que é comigo.
+@@ 110
+Acho que a pia do meu banheiro quebrou! Não escoa mais e vive fazendo uns barulhos esquisitos de borbulha.
+@@ 111
+Tem alguma coisa na pia! Deixei meu anel cair lá dentro e, quando enfiei a mão pra pegar, senti alguma coisa tentando me morder!
+@@ 112
+Tem alguma coisa na minha banheira! Saiu de noite por um segundo e depois sumiu de volta pelo ralo.
+@@ 113
+Minha pia está entupida! Escoa muito devagar, e às vezes dá pra ouvir o cano forçando com a pressão. Ultimamente anda bem livre de cabelo e sujeira, então não sei o que está acontecendo.
+@@ 114
+Acho que meu gato se meteu com alguma coisa no porão. Tem um cheiro horrível vindo lá de baixo e agora ele está se comportando de um jeito muito estranho.
+@@ 115
+Ouvi um ganido estranho no sótão semana passada. Parece que afetou meu cachorro, ele não latiu mais desde então. Agora está começando a feder lá em cima...
+@@ 116
+Tem alguma coisa errada com as janelas do nosso porão! Por mais que eu feche bem, continuo sentindo uma corrente de ar vindo de algum lugar. Mal consigo dormir, o frio está começando a afetar os meus sonhos.
+@@ 117
+Encontrei uma porta... Acho que já vi esse lugar antes. Vi nos meus sonhos...
+@@ 118
+Tem alguma coisa invadindo a nossa casa! Tem lixo pra todo lado! Todas as latas foram derrubadas e toda noite ouço uma barulheira insuportável.
+@@ 119
+Dá pra ouvir alguma coisa fazendo barulho no sótão. Seja o que for, acho que é responsável por todos esses sacos de lixo espalhados...
+@@ 120
+Tem alguém lá fora! Mal dá pra ver, mas quer entrar...
+@@ 121
+Tem água pra todo lado! Veio uma tempestade e, de algum jeito, entrou tudo enquanto minha criança tomava conta da casa sozinha.
+@@ 122
+Tem um buraco enorme e fedorento do lado de fora da casa e quase caí dentro! Como isso aconteceu?
+@@ 123
+Tem alguma coisa na nossa casa! Tem pegadas de lama por todo canto, e o fedor aqui está insuportável.
+@@ 124
+Eu... preciso obedecer... preciso obedecer... não mereço viver... a pá de jardim... por favor, tire isso de mim...
+@@ 125
+Minha mãe estava no jardim quando, de repente, vi ela deitar de cara no nosso laguinho de peixes! Ela não para de dizer que "precisa obedecer".
+@@ 126
+Acho que alguma coisa está me deixando doente. Tenho dores de cabeça horrorosas, minha pele... está nascendo alguma coisa nela. Lavo muito bem as mãos todo santo dia, então preciso saber como isso pode acontecer comigo!
+@@ 127
+Acho que minha casa é mal-assombrada. Tem alguma coisa fazendo o sabonete se mexer no banheiro...
+@@ 128
+Meu marido está com a pior dor de cabeça, acho que pode ter a ver com alguma coisa que ele comeu no jardim! Ai, meu Deus! A cabeça dele! A cabeça dele!
+@@ 129
+Alguém está pregando uma peça na gente! Tem uma árvore crescendo na nossa sala, coberta de roupas!
+@@ 130
+Tem alguma coisa crescendo na nossa casa! É grossa, verde, cheia de folhas, e não para de crescer!
+@@ 131
+Minhas portas não abrem! Dá pra sentir alguma coisa empurrando do outro lado, faz um barulho de coisa crocante. Minhas janelas também estão começando a ficar cobertas de umas folhas estranhas. O que está acontecendo?
+@@ 132
+Tem alguma coisa do lado de fora da minha casa. Ainda não consegui ver nada, mas parece que estou sob observação. Como se as árvores estivessem me olhando...
+@@ 133
+Alguém está me perseguindo. Escuto o farfalhar no mato lá fora. Acho que as árvores estão metidas nisso.
+@@ 134
+Tem alguma coisa no vão da nossa escada! É gosmenta, grande e parece algum tipo de animal! Por favor, mandem alguém pra se livrar desse negócio!
+@@ 135
+Acho que alguma coisa entrou no nosso porão. A passagem pra descer está coberta de uma substância grossa e gosmenta, quase quebrei o pescoço! Não sei o que tem lá embaixo, mas tenho medo de descer mais pra ver o que é.
+@@ 136
+Meus armários estão cheios de folhas! Todas as minhas xícaras e louças estão cobertas dessa porcaria podre.
+@@ 137
+Minha lava-louças está infestada! Tem alguma coisa batendo asas lá dentro quando abro, e não faço ideia do que é. Parece que tem um resíduo de folhas cobrindo tudo.
+@@ 138
+Tem alguma coisa no nosso piso! As tábuas do assoalho andam menos firmes e rangem cada dia mais.
+@@ 139
+Tem alguma coisa nas paredes! Começaram a surgir rasguinhos na pintura, junto com furinhos que estão aparecendo por todas as paredes.
+@@ 140
+Estou com a pior dor de cabeça agora e tenho medo de que seja um vazamento de gás ou algo assim. Faz meses que não me arrisco a encostar nos aparelhos a gás, nem no cortador de grama a gasolina, e agora estou com calafrios! Por favor, mandem alguém inspecionar a nossa casa!
+@@ 141
+Acabamos de voltar da nossa grande viagem em família e todo mundo está ficando com febre! Não conseguimos contratar ninguém pra olhar a casa nem cuidar do gramado, e receio que algum mofo ou coisa do tipo esteja deixando a família doente.
+@@ 142
+Acabei de me mudar pra casa nova e, por algum motivo, achei um ovo no chão do banheiro! Mal fechamos a compra e já estou com medo de que alguma cobra ou praga tenha entrado em casa!
+@@ 143
+Acho que tem algo errado com o nosso encanamento. Não conseguimos dar descarga mesmo com o vaso totalmente limpo, e ouço uns barulhos estranhos vindo do banheiro de noite!
+@@ 144
+Tem alguma coisa entrando na nossa casa! Dá pra ouvir um barulho horrível de mastigação toda noite, e toda manhã aparecem tufos de pelo estranhos perto das lixeiras tombadas!
+@@ 145
+Perdi meu dedo! Deixei o relógio cair no lixo e, quando enfiei a mão pra pegar, ALGUMA COISA ARRANCOU MEU DEDO COM UMA MORDIDA.
+@@ 146
+Tem terra pela casa toda! Alguma coisa entrou, e agora tudo que é planta e flor está começando a crescer bem dentro da minha sala!
+@@ 147
+Tem aranha pra todo lado na nossa casa! Não paro de achar, e agora descobri o que parece ser um jardim inteiro no sótão, abarrotado delas! Por favor, mandem alguém resolver isso imediatamente.
+@@ 148
+Tem ladrões na minha casa! Acho que estão morrendo ou coisa assim. Ontem à noite deu pra ouvir um chiado, como um balão agudo, e quando acordei tinham sumido com nossos casacos e chapéus!
+@@ 149
+Tem um buraco no nosso telhado! Não vejo nada no chão nem no telhado, então acho que nada caiu em cima, mas estão faltando várias coisas em casa, inclusive cobertores e roupas de cama. Será que é algum tipo estranho de vandalismo?!
+@@ 150
+Alguma coisa deu no meu bicho de estimação! Está agindo de um jeito muito estranho e não para de cavar buracos! Até seria normal se fosse um cachorro, mas estamos falando do nosso gato!
+@@ 151
+Tem alguma coisa crescendo no meu cachorro! Ele não fica parado muito tempo, mas dá pra ver alguma coisa nascendo na cara dele! Não consigo tirar sem ele ficar doido.
+@@ 152
+Acho que minha casa pode ser mal-assombrada! Outro dia vi uma porta fechar sozinha, e juro que vi alguém atrás de mim quando fechei o armário com espelho hoje de manhã.
+@@ 153
+Tem alguma coisa na minha casa e quer que eu vá embora! De noite parece que estou sob vigilância. Alguém fica sussurrando pra eu sair de casa. Estou em pânico, e agora acho que estou vendo coisas no meu reflexo.
+@@ 154
+Tem alguma coisa nas nossas paredes! Fico ouvindo um barulho estranho vindo delas, parece quase ar escapando de flautas, sei lá.
+@@ 155
+Tem um som estranho na minha casa. Parece quase música, mas é bem fraco e abafado. Acho que pode estar vindo do porão. Nunca me arrisco a descer lá, porque nunca terminamos o porão e está cheio de poeira e teias de aranha.
+@@ 156
+Tem alguma coisa na nossa adega e não consigo distinguir o que é, parece quase invisível? Voa muito rápido de um lado pro outro e já quebrou várias garrafas.
+@@ 157
+Acho que podemos estar com um problema de mofo! Neste fim de semana eu estava degustando alguns dos meus tintos preferidos e o gosto era horroroso! Só compro garrafas das empresas mais confiáveis, então só posso imaginar que tem a ver com o ambiente onde guardo!
+@@ 158
+Está acontecendo alguma coisa com a porta do nosso porão! Tem um negócio grudento nela, quase como se estivesse vazando.
+@@ 159
+Tem alguma coisa errada com a escada do nosso porão! Está rangendo mais que o normal, e toda grudenta, gosmenta e fedendo muito. Nosso cachorro vive tentando lamber.

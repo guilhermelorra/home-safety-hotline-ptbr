@@ -1,0 +1,210 @@
+@@ 0
+Animação
+@@ 1
+Galhadas Fúngicas
+@@ 2
+Gnomo de Sótão
+@@ 3
+Trepadeiras de Outono
+@@ 4
+Avalanches
+@@ 5
+Morcego
+@@ 6
+Percevejos
+@@ 7
+Bruxa da Cama
+@@ 8
+Dentes de Cama
+@@ 9
+Abelhas
+@@ 10
+Belsnickel
+@@ 11
+Mofo Preto
+@@ 12
+Boggart
+@@ 13
+Monóxido de Carbono
+@@ 14
+Formigas-Carpinteiras
+@@ 15
+Gruta de Porão
+@@ 16
+Excrescências de Porão
+@@ 17
+Cloch
+@@ 18
+Labirinto de Closet
+@@ 19
+Baratas
+@@ 20
+Hobb Comum
+@@ 21
+Hobb de Escrivaninha
+@@ 22
+Dorcha
+@@ 23
+Tecelã de Sonhos
+@@ 24
+Anões
+@@ 25
+Elfos
+@@ 26
+Nome do Monstro
+@@ 27
+ERRO DE REDE
+@@ 28
+Banquete Feérico
+@@ 29
+Gripe Feérica
+@@ 30
+Falso Artefato
+@@ 31
+Falsa Beterraba
+@@ 32
+Falsos Cantores de Natal
+@@ 33
+Falsa Flor
+@@ 34
+Falsa Roseira
+@@ 35
+Raízes de Assoalho
+@@ 36
+Boggart Esquecido
+@@ 37
+Hobb de Rachadura
+@@ 38
+Fogos-Fátuos de Geada
+@@ 39
+Canos Congelados
+@@ 40
+A Bruxa dos Presentes
+@@ 41
+Tuco-Tuco
+@@ 42
+Hans
+@@ 43
+A Horda
+@@ 44
+Incêndios Domésticos
+@@ 45
+Mosca Doméstica
+@@ 46
+Aranha Doméstica
+@@ 47
+A Caçada
+@@ 48
+Kobold
+@@ 49
+Diabrete de Abajur
+@@ 50
+Gnomo de Lavanderia
+@@ 51
+Leprechaun
+@@ 52
+A Locomotiva
+@@ 53
+Lussi
+@@ 54
+A Égua
+@@ 55
+Fogo-Fátuo da Memória
+@@ 56
+Camundongos
+@@ 57
+Ninfa de Espelho
+@@ 58
+Toupeira
+@@ 59
+Feiticeiro da Montanha
+@@ 60
+O Rei dos Camundongos
+@@ 61
+Porta do Vizinho
+@@ 62
+Gnomo Noturno
+@@ 63
+Fogo-Fátuo Noturno
+@@ 64
+Ogra
+@@ 65
+Perchta
+@@ 66
+Diabretes de Pinheiro
+@@ 67
+Excrescência de Cano
+@@ 68
+Hobb de Encanamento
+@@ 69
+Pooka
+@@ 70
+Portal
+@@ 71
+Guaxinim
+@@ 72
+Ninfa da Chuva
+@@ 73
+Reanimação
+@@ 74
+Nariz Vermelho
+@@ 75
+O Santo
+@@ 76
+Muda
+@@ 77
+Fundação Cedendo
+@@ 78
+O Pecador
+@@ 79
+Golens de Neve
+@@ 80
+Diabrete de Sabonete
+@@ 81
+Árvore de Ramos
+@@ 82
+Cipós de Ramos
+@@ 83
+Spriggan
+@@ 84
+Lesma de Escada
+@@ 85
+Fogos-Fátuos de Açúcar
+@@ 86
+Diabrete do Chá
+@@ 87
+Cupins
+@@ 88
+Carrapatos
+@@ 89
+Fogos-Fátuos do Tempo
+@@ 90
+Hobb de Privada
+@@ 91
+Gnomo do Lixo
+@@ 92
+Gnomo Viajante
+@@ 93
+Troll
+@@ 94
+O Crepúsculo
+@@ 95
+Fungos Unicórnio
+@@ 96
+Resquício de Feiticeiro
+@@ 97
+Fungos Assobiadores
+@@ 98
+Wight
+@@ 99
+Diabrete do Vinho
+@@ 100
+Pelagem de Inverno
+@@ 101
+Secreções de Madeira
+@@ 102
+Gato de Yule
+@@ 103
+Bode de Yule
+@@ 104
+Rapazes de Yule
